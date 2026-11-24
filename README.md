@@ -1,8 +1,5 @@
 # Shared and Personalized Learning for Mood-Episode State Prediction
 
-Model code accompanying Study 3: a residual multilayer perceptron with frozen,
-shared and patient-specific learning strategies for wearable inputs.
-
 **This repository provides the modeling components, not the complete experimental
 pipeline or a reproduction of the paper's reported results.** No participant data,
 trained weights, fitted preprocessing objects, replay contents or research logs
