@@ -1,0 +1,6 @@
+# Tested Python 3.10 environment. Select a compatible PyTorch CUDA build if needed.
+numpy==1.26.4
+torch==2.7.1
+river==0.21.2
+# River's dataframe dependency, pinned to the verified environment.
+pandas==2.3.3
