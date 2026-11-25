@@ -1,5 +1,8 @@
 # Shared and Personalized Learning for Mood-Episode State Prediction
 
+Model code for mood-episode state prediction: a residual multilayer perceptron with frozen,
+shared and patient-specific learning strategies for wearable inputs.
+
 **This repository provides the modeling components, not the complete experimental
 pipeline or a reproduction of the paper's reported results.** No participant data,
 trained weights, fitted preprocessing objects, replay contents or research logs
@@ -110,7 +113,7 @@ both shared and personal CL/SCL. Fit-pool and online participants must be disjoi
 ## Files and Documentation
 
 ```text
-study3_models/
+mood_episode_models/
   model.py         # Residual network, initial training and frozen inference
   adapter.py       # Full-network weighted online update
   online.py        # Shared/personal ownership, buffers and update calls
